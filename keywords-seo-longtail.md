@@ -16,7 +16,7 @@
 ## 二、按材质分类
 - 不锈钢菜刀哪个牌子好（已覆盖：articles/buxiugang-caidao-napa-zi-hao.html）
 - 高碳钢菜刀容易生锈吗（已覆盖：articles/gaotanggang-caidao-rongyi-shengxiu.html）
-- 大马士革钢菜刀值得买吗
+- 大马士革钢菜刀值得买吗（已覆盖：articles/damoshige-caidao-zhidi.html）
 - 陶瓷菜刀好用吗缺点（已覆盖：articles/taoci-caidao-hao-yong-ma.html）
 - 钛合金菜刀有哪些
 - 夹层钢菜刀和普通钢区别
@@ -35,7 +35,7 @@
 - 王麻子菜刀怎么样（已覆盖：articles/wangmazi-caidao-zenmeyang.html）
 - 张小泉菜刀口碑如何（已覆盖：articles/zhangxiaoquan-caidao-koubei.html）
 - 德国双立人菜刀值得买吗（已覆盖：articles/shuanglichen-caidao-zhidemai.html）
-- 日本堺刀司菜刀好吗
+- 日本堺刀司菜刀好吗（已覆盖：articles/ri-ben-saidaoji-caidao.html）
 - 国产菜刀十大品牌排名（已覆盖：articles/guochan-caidao-shida-pinpai.html）
 - 菜刀品牌对比评测（已覆盖：articles/caidao-pinpai-duibi-pingce.html）
 - 小众精品菜刀推荐
@@ -54,7 +54,7 @@
 - 家庭主妇菜刀推荐
 - 餐厅后厨菜刀采购（已覆盖：articles/jiudian-shangyong-kan-dao.html）
 - 户外露营便携菜刀（已覆盖：articles/huwai-luying-biaxie-caidao.html）
-- 钓鱼专用杀鱼刀
+- 钓鱼专用杀鱼刀（已覆盖：articles/diaoyu-shayao-renjian.html）
 - 切肉刀和切菜刀分开（已覆盖：articles/qieru-dao-qiecaidao-fenkai.html）
 - 辅食刀宝宝专用
 - 面包刀不锯齿设计
@@ -64,7 +64,7 @@
 - 磨刀石和磨刀器选择（已覆盖：articles/modaoshi-he-modaoqi-xuanze.html）
 - 菜刀生锈了怎么处理（已覆盖：articles/caidao-shengxiu-zenme-chuli.html）
 - 菜刀保养方法大全（已覆盖：articles/zhangu-dao-baoyang.html）
-- 菜刀木柄开裂修复
+- 菜刀木柄开裂修复（已覆盖：articles/caidao-mubing-kailie.html）
 - 菜刀消毒杀菌方法（部分覆盖：articles/qieru-dao-qiecaidao-fenkai.html）
 - 菜刀存放避免钝化
 
@@ -77,7 +77,7 @@
 - 网上买菜刀靠谱吗（已覆盖：articles/wangshang-mai-caidao-kaopu.html）
 - 菜刀退换货注意事项（部分覆盖：articles/wangshang-mai-caidao-kaopu.html）
 
-## 已发布文章对照（截至 2026-10-27，共 32 篇）
+## 已发布文章对照（截至 2026-12-05，共 37 篇）
 1. articles/zhangu-dao-zenme-xuan.html — 斩骨刀怎么选（主词：斩骨刀怎么选/家用斩骨刀）
 2. articles/zhangu-dao-he-qiepian-dao-de-qubie.html — 斩骨刀和切片刀的区别
 3. articles/jiayong-zhangu-dao-tuijian.html — 家用斩骨刀推荐：砍猪蹄牛骨选多厚
@@ -110,15 +110,20 @@
 30. articles/xiaocaidao-bianxie-shiyong.html — 小菜刀便携实用吗
 31. articles/huwai-luying-biaxie-caidao.html — 户外露营便携菜刀
 32. articles/qieru-dao-qiecaidao-fenkai.html — 切肉刀和切菜刀分开
+33. articles/ri-ben-saidaoji-caidao.html — 日本堺刀司菜刀怎么样
+34. articles/diaoyu-shayao-renjian.html — 钓鱼专用杀鱼刀
+35. articles/shuhudao-bao-bao-zhuanyong.html — 辅食刀宝宝专用
+36. articles/damoshige-caidao-zhidi.html — 大马士革钢菜刀值得买吗
+37. articles/caidao-mubing-kailie.html — 菜刀木柄开裂修复
 
 ## 后续选题优先级建议（高流量长尾优先）
-1. 日本堺刀司菜刀好吗（进口品牌长尾，承接品牌流量）
-2. 钓鱼专用杀鱼刀（场景细分词）
-3. 辅食刀宝宝专用（场景细分词）
-4. 大马士革钢菜刀值得买吗（材质故事词，易出内容）
-5. 菜刀木柄开裂修复（保养痛点词）
-6. 菜刀太轻好不好用 / 菜刀防滑手柄重要吗（选购细节词）
-7. 厨师刀和主厨刀区别（专业对比词）
-8. 菜刀批发厂家渠道（B端词，转化意图高）
+1. 辅食刀宝宝专用 → 已覆盖（35）
+2. 菜刀太轻好不好用 / 菜刀防滑手柄重要吗（选购细节词）
+3. 厨师刀和主厨刀区别（专业对比词）
+4. 菜刀批发厂家渠道（B端词，转化意图高）
+5. 小众精品菜刀推荐（长尾品牌词）
+6. 面包刀不锯齿设计（场景细分词）
+7. 钛合金菜刀有哪些（材质故事词）
+8. 夹层钢菜刀和普通钢区别（材质对比词）
 
 > 注意：品牌类文章涉及第三方品牌，写作时基于公开资料客观陈述、注明来源与更新日期，避免不实对比；涉及本站产品时内链到产品页或文章中心。
