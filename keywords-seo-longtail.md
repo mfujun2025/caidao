@@ -29,7 +29,7 @@
 - 菜刀套装性价比推荐（已覆盖：articles/caidao-tao-xingjiabi.html）
 - 菜刀促销活动和优惠
 - 菜刀线上买还是线下买（部分覆盖：articles/wangshang-mai-caidao-kaopu.html）
-- 菜刀批发厂家渠道
+- 菜刀批发厂家渠道（已覆盖：articles/caidao-pifa-changjia.html）
 
 ## 四、按品牌分类
 - 王麻子菜刀怎么样（已覆盖：articles/wangmazi-caidao-zenmeyang.html）
@@ -38,13 +38,13 @@
 - 日本堺刀司菜刀好吗（已覆盖：articles/ri-ben-saidaoji-caidao.html）
 - 国产菜刀十大品牌排名（已覆盖：articles/guochan-caidao-shida-pinpai.html）
 - 菜刀品牌对比评测（已覆盖：articles/caidao-pinpai-duibi-pingce.html）
-- 小众精品菜刀推荐
+- 小众精品菜刀推荐（已覆盖：articles/xiaozhong-jingpin-caidao.html）
 - 厨师专用菜刀品牌（已覆盖：articles/chushi-caidao-pinpai.html）
 
 ## 五、按规格/尺寸分类
 - 菜刀尺寸怎么选合适（已覆盖：articles/caidao-chicun-zenme-xuan.html）
 - 8寸菜刀适合家庭用吗（已覆盖：articles/bacun-caidao-shihe-jiating.html）
-- 厨师刀和主厨刀区别
+- 厨师刀和主厨刀区别（已覆盖：articles/chushi-dao-vs-zhuchu-dao.html）
 - 菜刀重量轻重哪个好（部分覆盖：斩骨刀选购指南）
 - 小菜刀便携实用吗（已覆盖：articles/xiaocaidao-bianxie-shiyong.html）
 - 不同身材选菜刀尺寸
@@ -71,13 +71,13 @@
 ## 八、按避坑/选购建议分类
 - 菜刀选购常见误区（已覆盖：articles/caidao-xuangou-wuqu.html）
 - 便宜菜刀容易断吗（已覆盖：articles/pianyi-caidao-rongyi-duan.html）
-- 菜刀太轻好不好用
-- 菜刀防滑手柄重要吗
+- 菜刀太轻好不好用（已覆盖：articles/caidao-tai-qing-haoyong.html）
+- 菜刀防滑手柄重要吗（已覆盖：articles/caidao-fanghu-shouba.html）
 - 菜刀开刃角度怎么选
 - 网上买菜刀靠谱吗（已覆盖：articles/wangshang-mai-caidao-kaopu.html）
 - 菜刀退换货注意事项（部分覆盖：articles/wangshang-mai-caidao-kaopu.html）
 
-## 已发布文章对照（截至 2026-12-05，共 37 篇）
+## 已发布文章对照（截至 2026-12-07，共 42 篇）
 1. articles/zhangu-dao-zenme-xuan.html — 斩骨刀怎么选（主词：斩骨刀怎么选/家用斩骨刀）
 2. articles/zhangu-dao-he-qiepian-dao-de-qubie.html — 斩骨刀和切片刀的区别
 3. articles/jiayong-zhangu-dao-tuijian.html — 家用斩骨刀推荐：砍猪蹄牛骨选多厚
@@ -115,13 +115,18 @@
 35. articles/shuhudao-bao-bao-zhuanyong.html — 辅食刀宝宝专用
 36. articles/damoshige-caidao-zhidi.html — 大马士革钢菜刀值得买吗
 37. articles/caidao-mubing-kailie.html — 菜刀木柄开裂修复
+38. articles/caidao-tai-qing-haoyong.html — 菜刀太轻好不好用
+39. articles/caidao-fanghu-shouba.html — 菜刀防滑手柄重要吗
+40. articles/chushi-dao-vs-zhuchu-dao.html — 厨师刀和主厨刀区别
+41. articles/caidao-pifa-changjia.html — 菜刀批发厂家渠道
+42. articles/xiaozhong-jingpin-caidao.html — 小众精品菜刀推荐
 
 ## 后续选题优先级建议（高流量长尾优先）
 1. 辅食刀宝宝专用 → 已覆盖（35）
-2. 菜刀太轻好不好用 / 菜刀防滑手柄重要吗（选购细节词）
-3. 厨师刀和主厨刀区别（专业对比词）
-4. 菜刀批发厂家渠道（B端词，转化意图高）
-5. 小众精品菜刀推荐（长尾品牌词）
+2. 菜刀太轻好不好用 / 菜刀防滑手柄重要吗 → 已覆盖（38/39）
+3. 厨师刀和主厨刀区别 → 已覆盖（40）
+4. 菜刀批发厂家渠道 → 已覆盖（41）
+5. 小众精品菜刀推荐 → 已覆盖（42）
 6. 面包刀不锯齿设计（场景细分词）
 7. 钛合金菜刀有哪些（材质故事词）
 8. 夹层钢菜刀和普通钢区别（材质对比词）
