@@ -18,8 +18,8 @@
 - 高碳钢菜刀容易生锈吗（已覆盖：articles/gaotanggang-caidao-rongyi-shengxiu.html）
 - 大马士革钢菜刀值得买吗（已覆盖：articles/damoshige-caidao-zhidi.html）
 - 陶瓷菜刀好用吗缺点（已覆盖：articles/taoci-caidao-hao-yong-ma.html）
-- 钛合金菜刀有哪些
-- 夹层钢菜刀和普通钢区别
+- 钛合金菜刀有哪些（已覆盖：articles/taijihe-jin-caidao.html）
+- 夹层钢菜刀和普通钢区别（已覆盖：articles/jiaocao-gan-jin-jin-caidao.html）
 - 菜刀材质硬度如何选择（已覆盖：articles/caidao-caizhi-zenme-xuan.html）
 
 ## 三、按价格/购买分类
@@ -57,7 +57,7 @@
 - 钓鱼专用杀鱼刀（已覆盖：articles/diaoyu-shayao-renjian.html）
 - 切肉刀和切菜刀分开（已覆盖：articles/qieru-dao-qiecaidao-fenkai.html）
 - 辅食刀宝宝专用
-- 面包刀不锯齿设计
+- 面包刀不锯齿设计（已覆盖：articles/mianbaoda-bu-cizu-sheji.html）
 
 ## 七、按保养/维护分类
 - 菜刀怎么磨锋利（已覆盖：articles/caidao-zenme-mo-fengli.html）
@@ -77,7 +77,7 @@
 - 网上买菜刀靠谱吗（已覆盖：articles/wangshang-mai-caidao-kaopu.html）
 - 菜刀退换货注意事项（部分覆盖：articles/wangshang-mai-caidao-kaopu.html）
 
-## 已发布文章对照（截至 2026-12-07，共 42 篇）
+## 已发布文章对照（截至 2026-12-09，共 45 篇）
 1. articles/zhangu-dao-zenme-xuan.html — 斩骨刀怎么选（主词：斩骨刀怎么选/家用斩骨刀）
 2. articles/zhangu-dao-he-qiepian-dao-de-qubie.html — 斩骨刀和切片刀的区别
 3. articles/jiayong-zhangu-dao-tuijian.html — 家用斩骨刀推荐：砍猪蹄牛骨选多厚
@@ -120,6 +120,9 @@
 40. articles/chushi-dao-vs-zhuchu-dao.html — 厨师刀和主厨刀区别
 41. articles/caidao-pifa-changjia.html — 菜刀批发厂家渠道
 42. articles/xiaozhong-jingpin-caidao.html — 小众精品菜刀推荐
+43. articles/mianbaoda-bu-cizu-sheji.html — 面包刀不锯齿设计
+44. articles/taijihe-jin-caidao.html — 钛合金菜刀有哪些
+45. articles/jiaocao-gan-jin-jin-caidao.html — 夹层钢菜刀和普通钢区别
 
 ## 后续选题优先级建议（高流量长尾优先）
 1. 辅食刀宝宝专用 → 已覆盖（35）
@@ -127,8 +130,8 @@
 3. 厨师刀和主厨刀区别 → 已覆盖（40）
 4. 菜刀批发厂家渠道 → 已覆盖（41）
 5. 小众精品菜刀推荐 → 已覆盖（42）
-6. 面包刀不锯齿设计（场景细分词）
-7. 钛合金菜刀有哪些（材质故事词）
-8. 夹层钢菜刀和普通钢区别（材质对比词）
+6. 面包刀不锯齿设计 → 已覆盖（43）
+7. 钛合金菜刀有哪些 → 已覆盖（44）
+8. 夹层钢菜刀和普通钢区别 → 已覆盖（45）
 
 > 注意：品牌类文章涉及第三方品牌，写作时基于公开资料客观陈述、注明来源与更新日期，避免不实对比；涉及本站产品时内链到产品页或文章中心。
