@@ -8,10 +8,10 @@
 - 厨房菜刀家用推荐（已覆盖：articles/chufang-caidao-jiayong-tuijian.html）
 - 厨师专用菜刀品牌
 - 切片刀和砍骨刀区别（已覆盖：articles/zhangu-dao-he-qiepian-dao-de-qubie.html）
-- 水果刀小菜刀推荐
+- 水果刀小菜刀推荐（已覆盖：articles/shuiguo-dao-xiaocai-dao-tuijian.html）
 - 中式菜刀vs西式厨刀（已覆盖：articles/zhongshi-caidao-vs-xishi-chudao.html）
-- 多功能料理刀怎么选
-- 剁骨刀硬度和韧性平衡
+- 多功能料理刀怎么选（已覆盖：articles/duogongneng-liaoli-dao.html）
+- 剁骨刀硬度和韧性平衡（已覆盖：articles/duogu-dao-yingdu-renxing.html）
 
 ## 二、按材质分类
 - 不锈钢菜刀哪个牌子好（已覆盖：articles/buxiugang-caidao-napa-zi-hao.html）
@@ -66,18 +66,18 @@
 - 菜刀保养方法大全（已覆盖：articles/zhangu-dao-baoyang.html）
 - 菜刀木柄开裂修复（已覆盖：articles/caidao-mubing-kailie.html）
 - 菜刀消毒杀菌方法（部分覆盖：articles/qieru-dao-qiecaidao-fenkai.html）
-- 菜刀存放避免钝化
+- 菜刀存放避免钝化（已覆盖：articles/caidao-cunfang-bian-dun.html）
 
 ## 八、按避坑/选购建议分类
 - 菜刀选购常见误区（已覆盖：articles/caidao-xuangou-wuqu.html）
 - 便宜菜刀容易断吗（已覆盖：articles/pianyi-caidao-rongyi-duan.html）
 - 菜刀太轻好不好用（已覆盖：articles/caidao-tai-qing-haoyong.html）
 - 菜刀防滑手柄重要吗（已覆盖：articles/caidao-fanghu-shouba.html）
-- 菜刀开刃角度怎么选
+- 菜刀开刃角度怎么选（已覆盖：articles/caidao-kairen-jiaodu.html）
 - 网上买菜刀靠谱吗（已覆盖：articles/wangshang-mai-caidao-kaopu.html）
 - 菜刀退换货注意事项（部分覆盖：articles/wangshang-mai-caidao-kaopu.html）
 
-## 已发布文章对照（截至 2026-12-09，共 45 篇）
+## 已发布文章对照（截至 2026-12-11，共 50 篇）
 1. articles/zhangu-dao-zenme-xuan.html — 斩骨刀怎么选（主词：斩骨刀怎么选/家用斩骨刀）
 2. articles/zhangu-dao-he-qiepian-dao-de-qubie.html — 斩骨刀和切片刀的区别
 3. articles/jiayong-zhangu-dao-tuijian.html — 家用斩骨刀推荐：砍猪蹄牛骨选多厚
@@ -123,6 +123,11 @@
 43. articles/mianbaoda-bu-cizu-sheji.html — 面包刀不锯齿设计
 44. articles/taijihe-jin-caidao.html — 钛合金菜刀有哪些
 45. articles/jiaocao-gan-jin-jin-caidao.html — 夹层钢菜刀和普通钢区别
+46. articles/duogongneng-liaoli-dao.html — 多功能料理刀怎么选
+47. articles/caidao-kairen-jiaodu.html — 菜刀开刃角度怎么选
+48. articles/duogu-dao-yingdu-renxing.html — 剁骨刀硬度和韧性平衡
+49. articles/caidao-cunfang-bian-dun.html — 菜刀存放避免钝化
+50. articles/shuiguo-dao-xiaocai-dao-tuijian.html — 水果刀小菜刀推荐
 
 ## 后续选题优先级建议（高流量长尾优先）
 1. 辅食刀宝宝专用 → 已覆盖（35）
