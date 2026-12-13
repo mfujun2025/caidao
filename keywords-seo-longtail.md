@@ -24,11 +24,11 @@
 
 ## 三、按价格/购买分类
 - 菜刀多少钱一把合适（已覆盖：articles/caidao-duoshao-qian.html）
-- 便宜菜刀哪个牌子可靠（部分覆盖：articles/pianyi-caidao-rongyi-duan.html）
-- 进口菜刀品牌价格（部分覆盖：articles/caidao-pinpai-duibi-pingce.html）
+- 便宜菜刀哪个牌子可靠（已覆盖：articles/pianyi-caidao-pinpai-kaopu.html）
+- 进口菜刀品牌价格（已覆盖：articles/jin-kou-caidao-jiage.html）
 - 菜刀套装性价比推荐（已覆盖：articles/caidao-tao-xingjiabi.html）
 - 菜刀促销活动和优惠
-- 菜刀线上买还是线下买（部分覆盖：articles/wangshang-mai-caidao-kaopu.html）
+- 菜刀线上买还是线下买（已覆盖：articles/caidao-xianshang-haishi-xianxia.html）
 - 菜刀批发厂家渠道（已覆盖：articles/caidao-pifa-changjia.html）
 
 ## 四、按品牌分类
@@ -65,7 +65,7 @@
 - 菜刀生锈了怎么处理（已覆盖：articles/caidao-shengxiu-zenme-chuli.html）
 - 菜刀保养方法大全（已覆盖：articles/zhangu-dao-baoyang.html）
 - 菜刀木柄开裂修复（已覆盖：articles/caidao-mubing-kailie.html）
-- 菜刀消毒杀菌方法（部分覆盖：articles/qieru-dao-qiecaidao-fenkai.html）
+- 菜刀消毒杀菌方法（已覆盖：articles/caidao-xiaodu-shajun.html）
 - 菜刀存放避免钝化（已覆盖：articles/caidao-cunfang-bian-dun.html）
 
 ## 八、按避坑/选购建议分类
@@ -75,9 +75,9 @@
 - 菜刀防滑手柄重要吗（已覆盖：articles/caidao-fanghu-shouba.html）
 - 菜刀开刃角度怎么选（已覆盖：articles/caidao-kairen-jiaodu.html）
 - 网上买菜刀靠谱吗（已覆盖：articles/wangshang-mai-caidao-kaopu.html）
-- 菜刀退换货注意事项（部分覆盖：articles/wangshang-mai-caidao-kaopu.html）
+- 菜刀退换货注意事项（已覆盖：articles/caidao-tuihuanhuo-zhuyi.html）
 
-## 已发布文章对照（截至 2026-12-11，共 50 篇）
+## 已发布文章对照（截至 2026-12-13，共 55 篇）
 1. articles/zhangu-dao-zenme-xuan.html — 斩骨刀怎么选（主词：斩骨刀怎么选/家用斩骨刀）
 2. articles/zhangu-dao-he-qiepian-dao-de-qubie.html — 斩骨刀和切片刀的区别
 3. articles/jiayong-zhangu-dao-tuijian.html — 家用斩骨刀推荐：砍猪蹄牛骨选多厚
@@ -128,6 +128,11 @@
 48. articles/duogu-dao-yingdu-renxing.html — 剁骨刀硬度和韧性平衡
 49. articles/caidao-cunfang-bian-dun.html — 菜刀存放避免钝化
 50. articles/shuiguo-dao-xiaocai-dao-tuijian.html — 水果刀小菜刀推荐
+51. articles/jin-kou-caidao-jiage.html — 进口菜刀品牌价格
+52. articles/pianyi-caidao-pinpai-kaopu.html — 便宜菜刀哪个牌子可靠
+53. articles/caidao-xianshang-haishi-xianxia.html — 菜刀线上买还是线下买
+54. articles/caidao-xiaodu-shajun.html — 菜刀消毒杀菌方法
+55. articles/caidao-tuihuanhuo-zhuyi.html — 菜刀退换货注意事项
 
 ## 后续选题优先级建议（高流量长尾优先）
 1. 辅食刀宝宝专用 → 已覆盖（35）
