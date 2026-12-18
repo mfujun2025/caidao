@@ -77,7 +77,7 @@
 - 网上买菜刀靠谱吗（已覆盖：articles/wangshang-mai-caidao-kaopu.html）
 - 菜刀退换货注意事项（已覆盖：articles/caidao-tuihuanhuo-zhuyi.html）
 
-## 已发布文章对照（截至 2026-12-13，共 55 篇）
+## 已发布文章对照（截至 2026-12-19，共 60 篇）
 1. articles/zhangu-dao-zenme-xuan.html — 斩骨刀怎么选（主词：斩骨刀怎么选/家用斩骨刀）
 2. articles/zhangu-dao-he-qiepian-dao-de-qubie.html — 斩骨刀和切片刀的区别
 3. articles/jiayong-zhangu-dao-tuijian.html — 家用斩骨刀推荐：砍猪蹄牛骨选多厚
@@ -133,6 +133,11 @@
 53. articles/caidao-xianshang-haishi-xianxia.html — 菜刀线上买还是线下买
 54. articles/caidao-xiaodu-shajun.html — 菜刀消毒杀菌方法
 55. articles/caidao-tuihuanhuo-zhuyi.html — 菜刀退换货注意事项
+56. articles/caidao-duodajiumo-yici.html — 菜刀多久磨一次（新增长尾）
+57. articles/caidao-bengkou-xiufu.html — 菜刀崩口了怎么办（新增长尾）
+58. articles/buxiugang-vs-tangang-caidao.html — 不锈钢菜刀和碳钢菜刀哪个好（新增长尾）
+59. articles/zhanban-caizhi-zenme-xuan.html — 菜刀配什么砧板好（新增长尾）
+60. articles/qie-dongrou-yongshenme-dao.html — 切冻肉用什么刀（新增长尾）
 
 ## 后续选题优先级建议（高流量长尾优先）
 1. 辅食刀宝宝专用 → 已覆盖（35）
@@ -143,5 +148,7 @@
 6. 面包刀不锯齿设计 → 已覆盖（43）
 7. 钛合金菜刀有哪些 → 已覆盖（44）
 8. 夹层钢菜刀和普通钢区别 → 已覆盖（45）
+
+9. 新增长尾扩展（56~60）：磨刀频率 / 崩口修复 / 不锈钢vs碳钢 / 砧板搭配 / 切冻肉——均为场景化与对比型长尾，与既有文章不重复。
 
 > 注意：品牌类文章涉及第三方品牌，写作时基于公开资料客观陈述、注明来源与更新日期，避免不实对比；涉及本站产品时内链到产品页或文章中心。
